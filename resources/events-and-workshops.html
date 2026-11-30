@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css" />
+  <script src="../js/nav.js" defer></script>
 </head>
 <body>
 
@@ -30,9 +31,14 @@
   <header class="site-header">
     <div class="container nav-wrapper">
       <a href="../index.html" class="site-logo">
-        <img src="../images/ever-after-legacy-logo-background-removed.jpg" alt="ever after legacy logo" style="height: 28px; width: auto; max-height: 32px; object-fit: contain; display: block;" />
+        <img src="../images/ever-after-legacy-logo-cropped.png" alt="ever after legacy logo" style="height: 100px; width: auto; max-height: 100px; object-fit: contain; display: block;" />
       </a>
-      <nav class="site-nav" aria-label="Primary Navigation">
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <nav class="site-nav" id="primary-nav" aria-label="Primary Navigation">
           <a href="../index.html" class="">Home</a>
           <a href="../chaplain-chat.html" class="">Chaplain Chat</a>
           <a href="../resources.html" class="active">Resources</a>
@@ -118,7 +124,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="site-logo" style="justify-content: center;">
-        <img src="../images/ever-after-legacy-logo-background-removed.jpg" alt="ever after legacy logo" style="height: 28px; width: auto; max-height: 32px; object-fit: contain; display: block;" />
+        <img src="../images/ever-after-legacy-logo-cropped.png" alt="ever after legacy logo" style="height: 100px; width: auto; max-height: 100px; object-fit: contain; display: block;" />
       </div>
       <div class="footer-links">
         <a href="../index.html">Home</a>
