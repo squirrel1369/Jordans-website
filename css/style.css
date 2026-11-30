@@ -102,7 +102,7 @@ body {
 
 /* Header & Navigation */
 .site-header {
-  padding: 28px 0;
+  padding: 14px 0;
   border-bottom: 1px solid var(--color-border);
   background-color: rgba(247, 242, 230, 0.93);
   backdrop-filter: blur(8px);
@@ -457,7 +457,7 @@ p {
 /* Footer */
 .site-footer {
   margin-top: 96px;
-  padding: 56px 0 48px;
+  padding: 36px 0 36px;
   border-top: 1px solid var(--color-border);
   background-color: var(--color-bg-secondary);
   text-align: center;
